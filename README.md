@@ -90,17 +90,26 @@ The analysis also shows that predictions are more accurate for cheaper LEGO sets
 ```text
 LEGO_price_forecast/
 │
-├── ai_governance/       # AI governance documentation
-├── notebooks/           # Project notebooks
-├── report/              # Project report
+├── ai_governance/
+│   ├── AI_Audit_5.png
+│   ├── AI_AUDIT.md
+│   ├── CONTRIBUTIONS.md
+│   └── PROMPT_LOG.md
 │
-├── sets.csv             # Original dataset
-├── lego_cleaned.csv     # Cleaned dataset
-├── val_predictions.csv # Validation predictions
+├── data/
+│   ├── lego_cleaned.csv
+│   ├── sets.csv
+│   └── val_predictions.csv
 │
-├── week2.ipynb           # Main machine learning notebook
-├── requirements.txt     # Python dependencies
-└── README.md
+├── notebooks/
+│   ├── week2.ipynb
+│   └── week3.ipynb
+│
+├── report/
+│   └── Rendu_Week_1.pdf
+│
+├── README.md
+└── requirements.txt
 ```
 
 ## Installation and Usage
