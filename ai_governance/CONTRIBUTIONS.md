@@ -4,9 +4,11 @@
 
 ## Ownership Matrix
 
-| Pipeline module | Provisional lead | Responsibilities | Implementation references |
+The leads below follow the division agreed for the oral presentation.
+
+| Pipeline module | Lead | Responsibilities | Implementation references |
 | --- | --- | --- | --- |
-| 1. Data preparation and exploratory analysis | Alan | Inspect missing values and outliers, explore the target distribution and its relationship with other variables, and document cleaning decisions. | `week3.ipynb` · WEEK 2 · Clean the data, Outliers, Target distribution, Correlation analysis, Categorical feature analysis |
-| 2. Feature preprocessing and validation design | Erwan | Define the input features and target. Build the preprocessing pipeline, document the split, and check for leakage from preprocessing or repeated set identifiers. | `week3.ipynb` · WEEK 2 · Preprocessing, Pipeline, Several risks must be considered |
-| 3. Baseline, model training and tuning | Alan | Implement the baseline, train candidate models, and document model and hyperparameter choices across AutoML iterations. | `week3.ipynb` · WEEK 2 · Baseline model, AutoML v0.1. WEEK 3 · Improvement from the baseline, AutoML v0.2–v0.4 |
-| 4. Model evaluation and interpretation | Erwan | Compare baseline and candidate models on the agreed regression metrics, interpret performance differences, and document limitations for the report. | `week3.ipynb` · WEEK 2 · Baseline evaluation. WEEK 3 · Evaluation sections, Limitation of the last version, Limitations of AutoML v0.3 |
+| 1. Data preparation, exploratory analysis, and validation design | Erwan | Present the dataset, target, cleaning decisions, outliers, and relationships between features and prices. Explain the feature and target split and the training, validation, and test sets. | `week3.ipynb` · WEEK 2 · Start of the notebook through Preprocessing, up to the Pipeline heading |
+| 2. Preprocessing pipeline and baseline models | Alan | Explain numerical imputation and scaling, categorical encoding, and how the pipeline is fitted during cross-validation. Present the median dummy model and linear regression as baselines. | `week3.ipynb` · WEEK 2 · Pipeline, Baseline model, Baseline evaluation |
+| 3. Model selection and evaluation through AutoML v0.3 | Alan | Explain the candidate models, feature selection, and hyperparameter search. Compare v0.1, v0.2, and v0.3 on validation, and discuss the log target, ensemble models, and remaining errors on expensive sets. | `week3.ipynb` · WEEK 2 · AutoML v0.1. WEEK 3 · Limitation of the last version, AutoML v0.2, AutoML v0.3, Limitations of AutoML v0.3 |
+| 4. AutoML v0.4 and final evaluation | Erwan | Present TabPFN v2, compare the raw and log-transformed targets, and explain the final model selection, bootstrap results, and evaluation on the held-out test set. | `week3.ipynb` · WEEK 3 · AutoML v0.4 through Final Evaluation |
