@@ -2,8 +2,6 @@
 
 **Project:** LEGO Set Price Prediction
 
-**Draft ownership assignments.** Alan and Erwan are temporary assignees. Before submission, confirm the work each person completed and assign the four modules to four distinct group members, one lead per module.
-
 ## Ownership Matrix
 
 | Pipeline module | Provisional lead | Responsibilities | Implementation references |
